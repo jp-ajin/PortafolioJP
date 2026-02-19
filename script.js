@@ -37,8 +37,12 @@ function efectoHabilidades() {
 		document.getElementById("html").classList.add("barra-html");
 		document.getElementById("frameworks").classList.add("barra-framworks");
 		document.getElementById("js").classList.add("barra-js");
-		document.getElementById("react").classList.add("barra-react");
 		document.getElementById("git").classList.add("barra-git");
+		document.getElementById("php").classList.add("barra-php");
+		document.getElementById("mysql").classList.add("barra-mysql");
+		document.getElementById("figma").classList.add("barra-figma");
+		document.getElementById("genexus").classList.add("barra-genexus");
+		document.getElementById("ingles").classList.add("barra-ingles");
 	}
 }
 
@@ -93,7 +97,7 @@ $(document).ready(function () {
 			{
 				scrollTop: $(this.hash).offset().top,
 			},
-			1000
+			1000,
 		);
 	});
 });

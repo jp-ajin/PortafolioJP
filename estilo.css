@@ -6,7 +6,7 @@
 	--degradado: rgba(0, 0, 0, 0.7);
 	--color-boton: rgba(253, 185, 48, 0.8);
 	--colorBackground: #090924;
-	--colorSecond: #25e7c3;
+	--colorSecond: #ffbf00;
 }
 
 * {
@@ -42,7 +42,7 @@
 	background-position: center center; */
 	background: linear-gradient(
 		-45deg,
-		#25e7c3,
+		#1505a8,
 		var(--newDegradado),
 		var(--newDegradado),
 		#25e7c3
@@ -99,10 +99,14 @@ li a {
 }
 
 .presentacion {
-	max-width: 1100px;
+	background:
+		linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+		url("img/portada.jpg");
+	background-size: cover;
+	/*max-width: 1100px;*/
 	height: 100vh;
 	margin: auto;
-	color: #fff;
+	color: var(--colorSecond);
 	display: flex;
 	flex-direction: column;
 	align-items: center;
@@ -113,6 +117,7 @@ li a {
 	font-size: 75px;
 	margin-bottom: 25px;
 	text-align: center;
+	color: white;
 	/* background: -webkit-linear-gradient(45deg, #09009f, #00ff95 80%);
 	-webkit-background-clip: text;
 	-webkit-text-fill-color: transparent; */
@@ -152,7 +157,7 @@ li a {
 #habilidades {
 	padding: 75px 15px;
 	text-align: center;
-	background-color: #d5d5d5;
+	background-color: white;
 	height: auto;
 }
 
@@ -209,7 +214,8 @@ hr {
 /*<-- SECCION N I V E L - C O N O C I M I E N T O S -->*/
 
 .contenedor-skills {
-	background: linear-gradient(var(--newDegradado), rgba(0, 0, 0, 0.4)),
+	background:
+		linear-gradient(var(--newDegradado), rgba(0, 0, 0, 0.4)),
 		url("img/fondo-skills.jpg");
 	background-attachment: fixed;
 	background-repeat: no-repeat;
@@ -218,7 +224,7 @@ hr {
 	background-position: center center;
 	padding: 100px 0;
 	text-align: center;
-	height: 38rem;
+	height: auto;
 }
 
 #skills h3 {
@@ -278,18 +284,46 @@ hr {
 	animation: progreso3 2s forwards;
 }
 
-.barra-react {
+.barra-git {
 	background-color: #fff;
 	/*width: 30%;*/
 	height: 6px;
 	animation: progreso4 2s forwards;
 }
 
-.barra-git {
+.barra-php {
 	background-color: #fff;
 	/*width: 60%;*/
 	height: 6px;
 	animation: progreso5 2s forwards;
+}
+
+.barra-mysql {
+	background-color: #fff;
+	/*width: 60%;*/
+	height: 6px;
+	animation: progreso6 2s forwards;
+}
+
+.barra-figma {
+	background-color: #fff;
+	/*width: 60%;*/
+	height: 6px;
+	animation: progreso7 2s forwards;
+}
+
+.barra-genexus {
+	background-color: #fff;
+	/*width: 60%;*/
+	height: 6px;
+	animation: progreso8 2s forwards;
+}
+
+.barra-ingles {
+	background-color: #fff;
+	/*width: 60%;*/
+	height: 6px;
+	animation: progreso9 2s forwards;
 }
 
 @keyframes progreso1 {
@@ -324,7 +358,7 @@ hr {
 		width: 0;
 	}
 	100% {
-		width: 40%;
+		width: 50%;
 	}
 }
 
@@ -333,10 +367,45 @@ hr {
 		width: 0;
 	}
 	100% {
-		width: 50%;
+		width: 40%;
 	}
 }
 
+@keyframes progreso6 {
+	0% {
+		width: 0;
+	}
+	100% {
+		width: 40%;
+	}
+}
+
+@keyframes progreso7 {
+	0% {
+		width: 0;
+	}
+	100% {
+		width: 75%;
+	}
+}
+
+@keyframes progreso8 {
+	0% {
+		width: 0;
+	}
+	100% {
+		width: 60%;
+	}
+}
+
+@keyframes progreso9 {
+	0% {
+		width: 0;
+	}
+	100% {
+		width: 30%;
+	}
+}
 /* *********************/
 /* seccion P O R T F O L I O */
 /* *********************/
@@ -345,7 +414,7 @@ hr {
 	/* max-width: 1100px; */
 	padding: 60px 0;
 	margin: auto;
-	background: #d5d5d5;
+	background: white;
 	/* height: 60rem; */
 }
 
